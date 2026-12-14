@@ -1,7 +1,5 @@
 # Frank is a Crank
 
-![Gameplay Screenshot](res://assets/menu/menu.png)
-
 > **crank** *(noun)*: an eccentric or easily irritable person.
 
 Frank hasn't had his morning coffee. 
@@ -9,8 +7,8 @@ Frank hasn't had his morning coffee.
 In **Frank to 11**, you play as **the building**. Your only job is to guide Frank all the way up to the 11th floor for his caffeine fix
 ## Gameplay & Features
 
-* **Play as the Building:** Manipulate your own walls to redirect a very grumpy man safely toward the coffee machine on the top floor.
-* **Extendable Walls:** Dynamically draw and stretch walls to create paths and keep Frank from wrecking the place.
+* Manipulate your own walls to redirect a very grumpy man safely toward the coffee machine on the top floor.
+* Stretch and retract walls and push blocks to create paths and keep Frank from wrecking the place.
 
 ## Controls
 
