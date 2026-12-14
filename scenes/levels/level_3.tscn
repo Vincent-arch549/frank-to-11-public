@@ -14,7 +14,7 @@
 
 [sub_resource type="Resource" id="Resource_bmkqp"]
 script = ExtResource("3_f6egh")
-text = "I am too 𝗌̶𝗁̶𝗈̶𝗋̶𝗍̶ 
+text = "I am too [s]short[/s] 
 vertically challenged!"
 pause_after = 2.5
 metadata/_custom_type_script = "uid://dn5s5o7rvtgqu"

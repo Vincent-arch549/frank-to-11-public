@@ -101,7 +101,7 @@ func _play_quote_sequence(lines: Array[QuoteLine], author: String, author_durati
 	
 	# Fade in each line
 	for step in steps:
-		var lbl: Label = step["label"]
+		var lbl: RichTextLabel = step["label"]
 		var delay: float = step["delay"]
 		
 		var line_tween := create_tween()
@@ -115,16 +115,43 @@ func _play_quote_sequence(lines: Array[QuoteLine], author: String, author_durati
 	fade_out.tween_property(quote_container, "modulate:a", 0.0, 0.5)
 	await fade_out.finished
 
-func _create_styled_label(text_content: String, align: HorizontalAlignment, settings: LabelSettings) -> Label:
-	var lbl := Label.new()
-	lbl.text = text_content
-	lbl.horizontal_alignment = align
-	lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	lbl.custom_minimum_size = Vector2(max_quote_width, 0)
-	lbl.modulate.a = 0.0
+func _create_styled_label(text_content: String, align: HorizontalAlignment, settings: LabelSettings) -> RichTextLabel:
+	var rtl := RichTextLabel.new()
+
+	rtl.bbcode_enabled = true
+	rtl.fit_content = true
+	rtl.scroll_active = false
+	rtl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	rtl.custom_minimum_size = Vector2(max_quote_width, 0)
+	rtl.modulate.a = 0.0
+	
 	if settings:
-		lbl.label_settings = settings
-	return lbl
+		if settings.font:
+			rtl.add_theme_font_override("normal_font", settings.font)
+		rtl.add_theme_font_size_override("normal_font_size", settings.font_size)
+		rtl.add_theme_color_override("default_color", settings.font_color)
+		
+		if settings.outline_size > 0:
+			rtl.add_theme_constant_override("outline_size", settings.outline_size)
+			rtl.add_theme_color_override("font_outline_color", settings.outline_color)
+			
+		if settings.shadow_color.a > 0:
+			rtl.add_theme_color_override("font_shadow_color", settings.shadow_color)
+			rtl.add_theme_constant_override("shadow_offset_x", int(settings.shadow_offset.x))
+			rtl.add_theme_constant_override("shadow_offset_y", int(settings.shadow_offset.y))
+	
+	var aligned_text := text_content
+	match align:
+		HORIZONTAL_ALIGNMENT_CENTER:
+			aligned_text = "[center]" + text_content + "[/center]"
+		HORIZONTAL_ALIGNMENT_RIGHT:
+			aligned_text = "[right]" + text_content + "[/right]"
+		HORIZONTAL_ALIGNMENT_FILL:
+			aligned_text = "[fill]" + text_content + "[/fill]"
+			
+	rtl.text = aligned_text
+	return rtl
+
 
 func _set_circle_size(value: float) -> void:
 	shader_mat.set_shader_parameter("circle_size", value)
