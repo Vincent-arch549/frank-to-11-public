@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dnfho0cy1vcyh"]
+
+[ext_resource type="Script" uid="uid://dbxvvxslcii5w" path="res://scripts/pushable.gd" id="1_wtkjt"]
+[ext_resource type="Texture2D" uid="uid://u0o55vixlyuy" path="res://assets/entities/paper 2 (1).png" id="2_wtkjt"]
+
+[node name="Paper" type="Node2D" unique_id=1155042613 groups=["pushable"]]
+script = ExtResource("1_wtkjt")
+custom_fall_speed = 150.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1505594104]
+texture = ExtResource("2_wtkjt")
+centered = false

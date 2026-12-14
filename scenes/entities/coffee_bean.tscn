@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dblkhubehecxn"]
+
+[ext_resource type="Script" uid="uid://jco63pmmv5xx" path="res://scripts/coffee_bean.gd" id="1_hpch2"]
+[ext_resource type="Texture2D" uid="uid://cud1ipw3nde7b" path="res://assets/entities/island.png" id="1_nd2md"]
+
+[node name="CoffeeBean" type="Node2D" unique_id=707862816 groups=["coffee_bean", "pushable"]]
+script = ExtResource("1_hpch2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1274275200]
+texture = ExtResource("1_nd2md")
+centered = false

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cybvlkvape2gq"]
+
+[ext_resource type="Script" uid="uid://dbxvvxslcii5w" path="res://scripts/pushable.gd" id="1_3inec"]
+[ext_resource type="Texture2D" uid="uid://dntvvqjlqyf1h" path="res://assets/entities/box2.png" id="2_84kud"]
+
+[node name="Box" type="Node2D" unique_id=1155042613 groups=["pushable"]]
+script = ExtResource("1_3inec")
+custom_fall_speed = 1500.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1505594104]
+texture = ExtResource("2_84kud")
+centered = false

@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://d2wxgiak27pu6"]
+
+[ext_resource type="Script" uid="uid://h2r3po0j7uof" path="res://scripts/scene_transition.gd" id="1_0vbk2"]
+[ext_resource type="Shader" uid="uid://bu6pttuf8oerp" path="res://scenes/others/iris_wipe.gdshader" id="1_e0bkc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_u4pqk"]
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_7bl2j"]
+font_size = 40
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e0bkc"]
+shader = ExtResource("1_e0bkc")
+shader_parameter/circle_size = 1.5
+shader_parameter/center = Vector2(0.5, 0.5)
+shader_parameter/screen_ratio = 1.7777
+
+[node name="SceneTransition" type="CanvasLayer" unique_id=1874183293]
+process_mode = 3
+layer = 100
+script = ExtResource("1_0vbk2")
+line_settings = SubResource("LabelSettings_u4pqk")
+author_settings = SubResource("LabelSettings_7bl2j")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=267562112]
+material = SubResource("ShaderMaterial_e0bkc")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=739828894]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="QuoteContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1483740721]
+layout_mode = 2
+theme_override_constants/separation = 16

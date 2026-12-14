@@ -1,0 +1,53 @@
+[gd_resource type="Theme" format=3 uid="uid://dr7mohm8d5aqg"]
+
+[sub_resource type="DPITexture" id="DPITexture_6w3y4"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"#ff5d5d\" d=\"M2 1v8.586l1.293-1.293a1 1 0 0 1 1.414 0L7 10.587l2.293-2.293a1 1 0 0 1 1.414 0L13 10.586l1-1V6H9V1H2zm8 0v4h4zm-6 9.414-2 2V15h12v-2.586l-.293.293a1 1 0 0 1-1.414 0L10 10.414l-2.293 2.293a1 1 0 0 1-1.414 0L4 10.414z\"/></svg>
+"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ubiye"]
+bg_color = Color(0.27, 0.52599996, 0.75, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+expand_margin_top = 16.0
+expand_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8wyun"]
+bg_color = Color(0.22352941, 0.25490198, 0.61960787, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 15
+expand_margin_top = 16.0
+expand_margin_right = 16.0
+expand_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gop0m"]
+bg_color = Color(0.18039216, 0.19607843, 0.36078432, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+expand_margin_top = 16.0
+expand_margin_right = 16.0
+expand_margin_bottom = 16.0
+
+[resource]
+Slider/constants/center_grabber = 0
+Slider/constants/grabber_max_size = 0
+Slider/constants/grabber_offset = 0
+Slider/constants/tick_max_size = 0
+Slider/constants/tick_offset = 0
+Slider/icons/grabber = SubResource("DPITexture_6w3y4")
+Slider/icons/grabber_disabled = SubResource("DPITexture_6w3y4")
+Slider/icons/grabber_highlight = SubResource("DPITexture_6w3y4")
+Slider/icons/tick = SubResource("DPITexture_6w3y4")
+Slider/sounds/drag_ended_sound = null
+Slider/sounds/drag_started_sound = null
+Slider/sounds/focus_sound = null
+Slider/sounds/value_change_rejected_sound = null
+Slider/sounds/value_changed_sound = null
+Slider/styles/grabber_area = SubResource("StyleBoxFlat_ubiye")
+Slider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_8wyun")
+Slider/styles/slider = SubResource("StyleBoxFlat_gop0m")

@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://b4xsp5q7yh1ht"]
+
+[ext_resource type="Script" uid="uid://exiwklub5ovx" path="res://scripts/extendable_wall.gd" id="1_mpeh6"]
+[ext_resource type="Texture2D" uid="uid://dadpd0qea30t5" path="res://assets/entities/wall head.png" id="2_8vlf0"]
+[ext_resource type="Texture2D" uid="uid://bdu6gj8tx1j6l" path="res://assets/entities/wall tunnel.png" id="3_8igm7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lc1rj"]
+size = Vector2(256, 256)
+
+[sub_resource type="LabelSettings" id="LabelSettings_g2els"]
+font_size = 70
+font_color = Color(0, 0, 0, 1)
+outline_size = 30
+outline_color = Color(0.96862745, 0.96862745, 0.96862745, 1)
+
+[node name="ExtendableWall" type="Node2D" unique_id=452374864]
+script = ExtResource("1_mpeh6")
+cooldown_duration = 0.0
+
+[node name="Head" type="Area2D" parent="." unique_id=538362765]
+z_index = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Head" unique_id=2042964407]
+position = Vector2(128, 128)
+shape = SubResource("RectangleShape2D_lc1rj")
+
+[node name="Sprite2D" type="Sprite2D" parent="Head" unique_id=1989999046]
+position = Vector2(128, 128)
+texture = ExtResource("2_8vlf0")
+
+[node name="Body" type="NinePatchRect" parent="." unique_id=1618076747]
+visible = false
+offset_bottom = 256.0
+pivot_offset = Vector2(128, 128)
+texture = ExtResource("3_8igm7")
+
+[node name="LengthLabel" type="Label" parent="." unique_id=1918320224]
+z_index = 2
+offset_right = 256.0
+offset_bottom = 256.0
+pivot_offset = Vector2(128, 128)
+text = "1/4"
+label_settings = SubResource("LabelSettings_g2els")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TrackOverlay" type="Node2D" parent="." unique_id=1797300113]
+z_index = 100

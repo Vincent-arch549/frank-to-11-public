@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://qi7ms0crjvc5"]
+
+[ext_resource type="Script" uid="uid://ck8v7xxx5o7ar" path="res://scripts/intro.gd" id="1_ghf2u"]
+[ext_resource type="PackedScene" uid="uid://dcnhr3xhojpcr" path="res://scenes/levels/level_1.tscn" id="2_6pjl3"]
+[ext_resource type="Texture2D" uid="uid://dmuqqb8tpcmbi" path="res://assets/intro_panels/intro (1).png" id="2_g2ss2"]
+[ext_resource type="Texture2D" uid="uid://ca7krcw8noi5e" path="res://assets/intro_panels/intro (3).png" id="4_4u4qf"]
+[ext_resource type="Texture2D" uid="uid://b555on1mjvno0" path="res://assets/intro_panels/intro (2) (1).png" id="4_6pjl3"]
+[ext_resource type="Texture2D" uid="uid://lr01fp4rxaab" path="res://assets/intro_panels/intro (4).png" id="5_0hi4g"]
+[ext_resource type="Texture2D" uid="uid://bugmfbnb05h5h" path="res://assets/intro_panels/intro (6).png" id="7_6pjl3"]
+[ext_resource type="Texture2D" uid="uid://b0ms6ijdnw6o0" path="res://assets/intro_panels/intro (5)(1).png" id="7_eceps"]
+
+[node name="Intro" type="CanvasLayer" unique_id=1247826607]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1844863378]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6255971, 0.6255971, 0.6255971, 1)
+
+[node name="Container" type="Control" parent="." unique_id=2067489725]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ghf2u")
+starting_level = ExtResource("2_6pjl3")
+
+[node name="Panel1" type="TextureRect" parent="Container" unique_id=998996633]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_g2ss2")
+
+[node name="Panel2" type="TextureRect" parent="Container" unique_id=357237046]
+layout_mode = 0
+offset_left = 955.0
+offset_top = 2.0
+offset_right = 1915.0
+offset_bottom = 542.0
+texture = ExtResource("4_6pjl3")
+
+[node name="Panel3" type="TextureRect" parent="Container" unique_id=1709647402]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 529.0
+offset_right = 961.0
+offset_bottom = 1069.0
+texture = ExtResource("4_4u4qf")
+
+[node name="Panel4" type="TextureRect" parent="Container" unique_id=1802407275]
+layout_mode = 0
+offset_left = 942.0
+offset_top = 523.0
+offset_right = 1902.0
+offset_bottom = 1063.0
+texture = ExtResource("5_0hi4g")
+
+[node name="Panel5" type="TextureRect" parent="Container" unique_id=219643296]
+layout_mode = 0
+offset_left = 178.0
+offset_top = 71.0
+offset_right = 1419.0
+offset_bottom = 746.0
+texture = ExtResource("7_eceps")
+stretch_mode = 4
+
+[node name="Panel6" type="TextureRect" parent="Container" unique_id=1362421246]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 292.0
+offset_right = 1640.0
+offset_bottom = 954.0
+texture = ExtResource("7_6pjl3")
+stretch_mode = 4

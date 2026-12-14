@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cvpeesbc1y56s"]
+
+[ext_resource type="Script" uid="uid://ck8v7xxx5o7ar" path="res://scripts/intro.gd" id="1_xm18s"]
+[ext_resource type="PackedScene" uid="uid://b4pjg3xhotsk4" path="res://scenes/others/menu.tscn" id="2_y5sq7"]
+[ext_resource type="Texture2D" uid="uid://dfajadok31q35" path="res://assets/intro_panels/outro.png" id="3_y5sq7"]
+
+[node name="Outro" type="CanvasLayer" unique_id=1247826607]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1844863378]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6255971, 0.6255971, 0.6255971, 1)
+
+[node name="Container" type="Control" parent="." unique_id=2067489725]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_xm18s")
+auto_advance_delay = 0.0
+starting_level = ExtResource("2_y5sq7")
+
+[node name="Panel1" type="TextureRect" parent="Container" unique_id=998996633]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 256.0
+offset_right = 1472.0
+offset_bottom = 796.0
+texture = ExtResource("3_y5sq7")

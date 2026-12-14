@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://b4pjg3xhotsk4"]
+
+[ext_resource type="Texture2D" uid="uid://ril1m1g1mykd" path="res://assets/menu/menu.png" id="1_o0jty"]
+[ext_resource type="Script" uid="uid://chgxxnp5im1p5" path="res://scripts/button_manager.gd" id="2_lc6v4"]
+[ext_resource type="FontFile" uid="uid://jcqkp7tsvgva" path="res://InstrumentSerif-Regular.ttf" id="3_m7a7w"]
+[ext_resource type="Texture2D" uid="uid://didwjty7rburv" path="res://assets/menu/start hover.png" id="4_yrtxc"]
+[ext_resource type="Texture2D" uid="uid://c3yjod30ujqv6" path="res://assets/menu/start.png" id="5_y20k7"]
+[ext_resource type="Texture2D" uid="uid://cbopyo5s7vo86" path="res://assets/menu/start click.png" id="6_7oj0s"]
+[ext_resource type="Texture2D" uid="uid://dl0lefio0skhp" path="res://assets/menu/Frank to 11.png" id="13_2tb21"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lh5at"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.3)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_esxq7"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 0.75)
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8pog6"]
+atlas = ExtResource("4_yrtxc")
+region = Rect2(234, 187, 490, 169)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fy8yy"]
+texture = SubResource("AtlasTexture_8pog6")
+texture_margin_left = 32.0
+texture_margin_top = 32.0
+texture_margin_right = 32.0
+texture_margin_bottom = 32.0
+expand_margin_left = 32.0
+expand_margin_right = 32.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xqos6"]
+atlas = ExtResource("5_y20k7")
+region = Rect2(234, 187, 490, 169)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6wigr"]
+texture = SubResource("AtlasTexture_xqos6")
+texture_margin_left = 32.0
+texture_margin_top = 32.0
+texture_margin_right = 32.0
+texture_margin_bottom = 32.0
+expand_margin_left = 32.0
+expand_margin_right = 32.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bgr46"]
+atlas = ExtResource("6_7oj0s")
+region = Rect2(234, 187, 490, 169)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lnf0i"]
+texture = SubResource("AtlasTexture_bgr46")
+texture_margin_left = 32.0
+texture_margin_top = 32.0
+texture_margin_right = 32.0
+texture_margin_bottom = 32.0
+expand_margin_left = 32.0
+expand_margin_right = 32.0
+
+[sub_resource type="Theme" id="Theme_ffqrc"]
+default_font = ExtResource("3_m7a7w")
+default_font_size = 125
+Button/colors/font_color = Color(0.41960785, 0.627451, 1, 1)
+Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+Button/colors/font_focus_color = Color(0.53199995, 0.45999998, 1, 1)
+Button/colors/font_hover_color = Color(0.53333336, 0.45882353, 1, 1)
+Button/colors/font_hover_pressed_color = Color(0.22352941, 0.25490198, 0.61960787, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(0.22352941, 0.25490198, 0.61960787, 1)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
+Button/colors/icon_focus_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 1)
+Button/colors/icon_pressed_color = Color(1, 1, 1, 1)
+Button/constants/align_to_largest_stylebox = 0
+Button/constants/h_separation = 4
+Button/constants/icon_max_width = 0
+Button/constants/outline_size = 0
+Button/font_sizes/font_size = 125
+Button/fonts/font = ExtResource("3_m7a7w")
+Button/styles/disabled = SubResource("StyleBoxFlat_lh5at")
+Button/styles/focus = SubResource("StyleBoxFlat_esxq7")
+Button/styles/hover = SubResource("StyleBoxTexture_fy8yy")
+Button/styles/normal = SubResource("StyleBoxTexture_6wigr")
+Button/styles/pressed = SubResource("StyleBoxTexture_lnf0i")
+
+[node name="Node2D" type="Node2D" unique_id=59283391]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1832273581]
+position = Vector2(960, 540)
+texture = ExtResource("1_o0jty")
+
+[node name="ButtonManager" type="Control" parent="." unique_id=1777469560]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_lc6v4")
+
+[node name="Start" type="Button" parent="ButtonManager" unique_id=1895455038]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 768.0
+offset_top = 512.0
+offset_right = 1222.5
+offset_bottom = 740.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_ffqrc")
+
+[node name="FrankTo11" type="Sprite2D" parent="." unique_id=603702843]
+position = Vector2(1000, 300)
+texture = ExtResource("13_2tb21")
+
+[connection signal="pressed" from="ButtonManager/Start" to="ButtonManager" method="_on_start_pressed"]

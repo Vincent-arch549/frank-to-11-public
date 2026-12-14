@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://d25nc8yr0shfg"]
+
+[ext_resource type="Script" uid="uid://dbxvvxslcii5w" path="res://scripts/pushable.gd" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://c33r2egv7fqbl" path="res://assets/entities/frank.png" id="2_g2els"]
+
+[node name="Player" type="Node2D" unique_id=1849813930 groups=["player", "pushable"]]
+script = ExtResource("1_3vyb7")
+custom_fall_speed = 1500.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=242795111]
+texture = ExtResource("2_g2els")
+centered = false
