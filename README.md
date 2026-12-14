@@ -5,7 +5,7 @@
 Frank hasn't had his morning coffee. 
 
 In **Frank to 11**, you play as **the building**. Your only job is to guide Frank all the way up to the 11th floor for his caffeine fix
-## Gameplay & Features
+## Gameplay
 
 * Manipulate your own walls to redirect a very grumpy man safely toward the coffee machine on the top floor.
 * Stretch and retract walls and push blocks to create paths and keep Frank from wrecking the place.
